@@ -28,7 +28,7 @@ Una Tasca tiene los siguientes atributos:
 
 **Una tasca puede tener reservas de muchos clientes**. Una tasca **tiene uno o varios dueños**, pero como mínimo debe de tener uno. En una tasca trabajan empleados y un encargado.
 
-Tanto los **Usuarios** como las **Tascas **son **Publicadores**. **Un publicador** tiene su ID y **pueden publicar Posts**. Los Posts tienen los siguientes atributos:
+Tanto los **Usuarios** como las **Tascas** son **Publicadores**. **Un publicador** tiene su ID y **pueden publicar Posts**. Los Posts tienen los siguientes atributos:
 
 * _**Titulo del Post**_.
 * _**Contenido del Post**_.
