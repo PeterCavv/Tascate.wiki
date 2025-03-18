@@ -1,5 +1,8 @@
-# Modelo Entidad Relación de la Base de Datos
+<h1 style="color: #d700b0"> Modelo Entidad Relación de la Base de Datos </h1>
 
-![ER_TFG_2](https://github.com/user-attachments/assets/956852c4-e89f-43f0-9a64-0cfb84bb7c40)
+![ER_TFG_2 drawio](https://github.com/user-attachments/assets/cb80dd77-9a3d-458a-b4f4-ed246154300f)
 
-## Explicación del Modelo ER
+<h2 style="color: #d700b0"> Explicación del Modelo ER </h2>
+
+
+En la aplicación existen usuarios que tienen nombre, 
