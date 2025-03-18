@@ -35,3 +35,5 @@ Tanto los **Usuarios** como las **Tascas **son **Publicadores**. **Un publicador
 * _**Comentarios**_. Todos los publicadores pueden añadir comentarios.
 * _**La Fecha de Publicación del Post**_.
 * _**Likes**_. Un like tiene la fecha de cuando se dio y quién fue.
+
+# Modelo Relacional de la Base de Datos
