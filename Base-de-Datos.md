@@ -37,3 +37,6 @@ Tanto los **Usuarios** como las **Tascas** son **Publicadores**. **Un publicador
 * _**Likes**_. Un like tiene la fecha de cuando se dio y quién fue.
 
 # Modelo Relacional de la Base de Datos
+
+![RELACIONAL_TFG](https://github.com/user-attachments/assets/9f6fc9e4-d797-4c3d-a9a1-c412a4f66d62)
+
