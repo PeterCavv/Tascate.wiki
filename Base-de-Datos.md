@@ -1,6 +1,6 @@
 # Modelo Entidad Relación de la Base de Datos
 
-![ER_TFG_2 drawio](https://github.com/user-attachments/assets/53ae99bc-06ea-4c2b-9c86-737ce17c956f)
+![ER_TFG_3](https://github.com/user-attachments/assets/a0a89219-1be0-41fe-bc60-44563d796f20)
 
 ## Explicación del Modelo ER
 
@@ -38,5 +38,6 @@ Tanto los **Usuarios** como las **Tascas** son **Publicadores**. **Un publicador
 
 # Modelo Relacional de la Base de Datos
 
-![RELACIONAL_TFG](https://github.com/user-attachments/assets/9f6fc9e4-d797-4c3d-a9a1-c412a4f66d62)
+![RELACIONAL_TFG](https://github.com/user-attachments/assets/de8c5a2d-4d2b-4cca-b32a-6c8635480306)
+
 
