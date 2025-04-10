@@ -38,6 +38,7 @@ Tanto los **Usuarios** como las **Tascas** son **Publicadores**. **Un publicador
 
 # Modelo Relacional de la Base de Datos
 
-![RELACIONAL_TFG](https://github.com/user-attachments/assets/de8c5a2d-4d2b-4cca-b32a-6c8635480306)
+![RELACIONAL_TFG_3](https://github.com/user-attachments/assets/14c6a214-b904-4d9c-8a3c-15a32f842f6b)
+
 
 
