@@ -9,6 +9,7 @@ En la aplicación existen usuarios que tienen:
 * Nombre del usuario.
 * Email.
 * Contraseña.
+* Avatar
 
 Un Usuario **puede o no ser premium**. Además, pueden tener amistad con otros usuarios. **La amistad entre usuarios tiene estados** (si está **aceptada**, **pendiente** o **bloqueada**).
 
@@ -18,6 +19,8 @@ Un usuario debe de ser obligatoriamente uno de los siguientes subtipos:
 * **_Empleado_**: Empleado de una tasca.
 * **_Encargado_**: Empleado de una tasca que supervisa a los demás empleados.
 * **_Cliente_**: Tipo de usuario que consume. **Puede realizar reservas en las tascas y escribir reviews en las mismas**.
+* **_Tasca_**: Entidad representante del local. Pertenece a los subtipos ya que sigue la misma funcionalidad que un usuario, como puede ser iniciar
+sesión, publicar posts, además de los campos y funcionalidades únicas de la tasca.
 
 Una Tasca tiene los siguientes atributos:
 
