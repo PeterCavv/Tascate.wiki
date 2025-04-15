@@ -1,0 +1,23 @@
+# Reparto de tareas
+
+Se ha de utilizar la aplicación **_Trello_**, donde se crearán las tareas y serán asignadas a cada uno de los miembros del equipo de desarrollo. Se irán creando tareas dependiendo de las necesidades del desarrollo en el momento, haciendo así un avance más estructurado y eficiente.
+
+## Tareas
+
+**Todas las tareas tendrán una fecha estimada de fin**. A no ser que sea una tarea que requiera más tiempo, cada una tendrá como margen para ser realizada una semana. Cada semana se tendrá una reunión para ponernos al tanto del desarrollo y seguir con el mismo, añadiendo nuevas tareas para continuar la creación de la aplicación.
+
+Los estados de las tareas serán los siguientes:
+
+* **Pendiente**: Aquellas que aún no han empezado a ser desarrolladas.
+* **En proceso**: Las tareas en las que se están trabajando actualmente.
+* **En espera**: Las que han sido pausadas por algún motivo.
+* **Finalizadas**: Tareas que ya fueron terminadas.
+* **Denegadas**: Aquellas que, ya sea por cambios en el desarrollo o en la lógica de la aplicación, ya no es necesaria realizar.
+
+Cada tarea será creada siguiendo esta estructuración:
+
+* La tarea debe de contener en el nombre de la misma **[TASCATE]**.
+* Un guion y un número que refleje el número de la tarea.
+* Título que describa brevemente la tarea.
+
+_Por ejemplo: [Tascate] - 01 Creación de Base de Datos_
