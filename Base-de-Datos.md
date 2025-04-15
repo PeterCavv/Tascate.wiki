@@ -28,6 +28,7 @@ Una Tasca tiene los siguientes atributos:
 * Ubicación de la tasca.
 * Horario de Apertura y Cierre.
 * El Aforo máximo.
+* El menú del local.
 
 **Una tasca puede tener reservas de muchos clientes**. Una tasca **tiene uno o varios dueños**, pero como mínimo debe de tener uno. En una tasca trabajan empleados y un encargado.
 
