@@ -21,3 +21,10 @@ Cada tarea será creada siguiendo esta estructuración:
 * Título que describa brevemente la tarea.
 
 _Por ejemplo: [TASCATE] - 01 Creación de Base de Datos_
+
+# Control de versiones
+
+El proyecto será desarrollado y subido a GitHub y seguirá la siguiente estructuración:
+
+* **Cada tarea tendrá su propia rama.**
+* El nombre de la rama debe de ser el nombre de la aplicación y el número de la tarea. _Por ejemplo: TASCATE-01_.
