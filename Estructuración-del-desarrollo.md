@@ -20,4 +20,4 @@ Cada tarea será creada siguiendo esta estructuración:
 * Un guion y un número que refleje el número de la tarea.
 * Título que describa brevemente la tarea.
 
-_Por ejemplo: [Tascate] - 01 Creación de Base de Datos_
+_Por ejemplo: [TASCATE] - 01 Creación de Base de Datos_
