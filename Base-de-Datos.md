@@ -1,5 +1,8 @@
 # Modelo Entidad Relación de la Base de Datos
 
+***
+
+
 ![ER_TFG_3](https://github.com/user-attachments/assets/a0a89219-1be0-41fe-bc60-44563d796f20)
 
 ## Explicación del Modelo ER
