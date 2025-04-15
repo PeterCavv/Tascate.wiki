@@ -28,3 +28,5 @@ El proyecto será desarrollado y subido a GitHub y seguirá la siguiente estruct
 
 * **Cada tarea tendrá su propia rama.**
 * El nombre de la rama debe de ser el nombre de la aplicación y el número de la tarea. _Por ejemplo: TASCATE-01_.
+
+Las ramas requerirán de revisión antes de poder ser hacer merge a la rama principal. Además, deberán pasar los checks necesarios. **Las ramas solo serán subidas en el caso de que todo esté bien y la tarea se haya completado**.
