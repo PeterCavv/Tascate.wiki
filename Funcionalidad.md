@@ -1,3 +1,16 @@
+# Funcionalidad de Usuario
+
+Es posible acceder a la aplicación **_Tascate _**y visionar ciertos datos como las tascas sin necesidad de tener una sesión iniciada. No obstante, es necesario tener una cuenta en la aplicación para poder realizar las siguientes funciones:
+
+* **Realizar una reserva.**
+* **Dejar una review a una tasca.**
+* **Guardar tascas en favoritos.**
+* **Realizar posts.**
+* **Dejar likes o comentarios en posts.**
+* **Tener contactos.**
+
+***
+
 # Funcionalidad de las Tascas
 
 Las Tascas son un subtipo de Usuario, por lo que heredan del mismo. Los atributos especiales que tiene un usuario Tasca son los siguientes:
@@ -10,8 +23,6 @@ Las Tascas son un subtipo de Usuario, por lo que heredan del mismo. Los atributo
 predeterminado en la misma aplicación.
 * La dirección de la tasca.
 
-> ⚠️ Es importante destacar que solo los usuarios de subtipo cliente son capaces de dejar reviews, de añadir tascas a favoritos y realizar reservas.
-
 ## Reviews de una Tasca
 
 Una Tasca puede tener opiniones sobre el local de clientes que hayan visitado sus instalaciones. Estas se componen de un cuerpo y de una nota numérica. **La nota debe de estar entre 1 y 5, ambos inclusive. Solo puede existir una review del mismo cliente en la tasca**, pero sí puede ser editada y eliminada por el mismo que la publicó (o por el administrador). La propia Tasca también puede eliminar las reviews que los clientes dejan.
@@ -23,4 +34,6 @@ Los Clientes pueden guardar sus tascas favoritas para así ser mostradas con may
 ## Reservas
 
 La propia Tasca decide si su local permite reservas o no. Si tiene las reservas activadas, el cliente podrá realizarla mediante la aplicación, rellenando un simple formulario. **Las reservas pueden tener un precio que debe de ser mayor o igual a 0**.
+
+> ⚠️ Es importante destacar que solo los usuarios de subtipo cliente son capaces de dejar reviews, de añadir tascas a favoritos y realizar reservas.
 
