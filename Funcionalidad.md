@@ -20,5 +20,5 @@ Los Clientes pueden guardar sus tascas favoritas para así ser mostradas con may
 
 ## Reservas
 
-La propia Tasca decide si su local permite reservas o no. Si tiene las reservas activadas, el cliente podrá realizarla mediante la aplicación, rellenando un simple formulario. Las reservas pueden tener un precio que debe de ser mayor o igual a 0.
+La propia Tasca decide si su local permite reservas o no. Si tiene las reservas activadas, el cliente podrá realizarla mediante la aplicación, rellenando un simple formulario. **Las reservas pueden tener un precio que debe de ser mayor o igual a 0**.
 
