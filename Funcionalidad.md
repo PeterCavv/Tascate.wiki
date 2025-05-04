@@ -9,11 +9,25 @@
 Es posible acceder a la aplicación **_Tascate _**y visionar ciertos datos como las tascas sin necesidad de tener una sesión iniciada. No obstante, es necesario tener una cuenta en la aplicación para poder realizar las siguientes funciones:
 
 * **Realizar una reserva.**
-* **Dejar una review a una tasca.**
-* **Guardar tascas en favoritos.**
+* **Dejar una review a una tasca (solo Clientes).**
+* **Guardar tascas en favoritos (solo Clientes).**
 * **Realizar posts.**
 * **Dejar likes o comentarios en posts.**
 * **Tener contactos.**
+
+## Creación de un Usuario
+
+A la hora de crear un usuario, se debe elegir el subtipo de usuario que es (Cliente, Tasca, Propietario, Empleado o Encargado), y deberá proporcionar diferente información dependiendo del elegido.
+
+## Posts
+
+Todos los usuarios son capaces de realizar un post. Estos tienen:
+
+* El ID del usuario que lo creó.
+* El titulo del post, cuya longitud debe de ser inferior o igual a 50.
+* El contenido del post, cuya longitud debe de ser inferior o igual a 500.
+
+Cualquier usuario puede dejar un comentario en el post y/o dar like.
 
 ***
 
