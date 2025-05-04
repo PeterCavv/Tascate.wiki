@@ -1,3 +1,6 @@
+Índice:
+* [Funcionalidad de Usuario](https://github.com/PeterCavv/Tascate/wiki/Funcionalidad#funcionalidad-de-usuario)
+
 # Funcionalidad de Usuario
 
 Es posible acceder a la aplicación **_Tascate _**y visionar ciertos datos como las tascas sin necesidad de tener una sesión iniciada. No obstante, es necesario tener una cuenta en la aplicación para poder realizar las siguientes funciones:
