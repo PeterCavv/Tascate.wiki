@@ -1,6 +1,6 @@
 Índice:
-* [Funcionalidad de Usuario](https://github.com/PeterCavv/Tascate/wiki/Funcionalidad#funcionalidad-de-usuario)
-* [Funcionalidad de Tascas](https://github.com/PeterCavv/Tascate/wiki/Funcionalidad#funcionalidad-de-las-tascas)
+1.  [Funcionalidad de Usuario](https://github.com/PeterCavv/Tascate/wiki/Funcionalidad#funcionalidad-de-usuario)
+2.  [Funcionalidad de Tascas](https://github.com/PeterCavv/Tascate/wiki/Funcionalidad#funcionalidad-de-las-tascas)
 
 # Funcionalidad de Usuario
 
