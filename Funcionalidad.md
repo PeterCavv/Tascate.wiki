@@ -24,8 +24,8 @@ A la hora de crear un usuario, se debe elegir el subtipo de usuario que es (Clie
 Todos los usuarios son capaces de realizar un post. Estos tienen:
 
 * El ID del usuario que lo creó.
-* El titulo del post, cuya longitud debe de ser inferior o igual a 50.
-* El contenido del post, cuya longitud debe de ser inferior o igual a 500.
+* El **titulo **del post, cuya **longitud debe de ser inferior o igual a 50**.
+* El **contenido **del post, cuya **longitud debe de ser inferior o igual a 500**.
 
 Cualquier usuario puede dejar un comentario en el post y/o dar like.
 
