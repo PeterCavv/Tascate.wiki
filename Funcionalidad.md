@@ -6,7 +6,7 @@
 
 # Funcionalidad de Usuario
 
-Es posible acceder a la aplicación **_Tascate _**y visionar ciertos datos como las tascas sin necesidad de tener una sesión iniciada. No obstante, es necesario tener una cuenta en la aplicación para poder realizar las siguientes funciones:
+Es posible acceder a la aplicación **_Tascate_** y visionar ciertos datos como las tascas sin necesidad de tener una sesión iniciada. No obstante, es necesario tener una cuenta en la aplicación para poder realizar las siguientes funciones:
 
 * **Realizar una reserva.**
 * **Dejar una review a una tasca.**
