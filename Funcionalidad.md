@@ -35,5 +35,5 @@ Los Clientes pueden guardar sus tascas favoritas para así ser mostradas con may
 
 La propia Tasca decide si su local permite reservas o no. Si tiene las reservas activadas, el cliente podrá realizarla mediante la aplicación, rellenando un simple formulario. **Las reservas pueden tener un precio que debe de ser mayor o igual a 0**.
 
-> ⚠️ Es importante destacar que solo los usuarios de subtipo cliente son capaces de dejar reviews, de añadir tascas a favoritos y realizar reservas.
+> ⚠️ Es importante destacar que solo los usuarios de subtipo Cliente son capaces de dejar reviews, de añadir tascas a favoritos y realizar reservas.
 
