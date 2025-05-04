@@ -16,6 +16,8 @@ Una Tasca puede tener opiniones sobre el local de clientes que hayan visitado su
 
 ## Tascas Favoritas
 
+> Prueba de esta cosa que no sé lo que es.
+
 Los Clientes pueden guardar sus tascas favoritas para así ser mostradas con mayor prioridad. **Si la tasca es eliminada, el valor de favorito no se eliminará, sino que no le será mostrado al usuario.**
 
 ## Reservas
