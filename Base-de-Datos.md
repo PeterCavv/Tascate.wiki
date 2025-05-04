@@ -1,6 +1,6 @@
 Índice:
 
-1. [Entidad Relación de la BDD](https://github.com/PeterCavv/Tascate/wiki/Base-de-Datos/#modelo_entidad_relación_de_la_base_de_datos)
+1. [Entidad Relación de la BDD](https://github.com/PeterCavv/Tascate/wiki/Base-de-Datos#modelo_entidad_relación_de_la_base_de_datos)
 
 ***
 
