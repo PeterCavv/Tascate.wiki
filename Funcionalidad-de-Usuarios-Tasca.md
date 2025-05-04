@@ -1,0 +1,24 @@
+# Funcionalidad de las Tascas
+
+Las Tascas son un subtipo de Usuario, por lo que heredan del mismo. Los atributos especiales que tiene un usuario Tasca son los siguientes:
+
+* El ID del Usuario al que pertenece.
+* El nombre de la Tasca.
+* La hora tanto de apertura como de cierre.
+* La capacidad del local. **La capacidad permitida a introducir no puede ser inferior o igual a 0**.
+* El menú de bebidas/comidas que ofrece. Este se subirá por el usuario en un formato permitido (PDF) o también crear un documento PDF con un diseño
+predeterminado en la misma aplicación.
+* La dirección de la tasca.
+
+## Reviews de una Tasca
+
+Una Tasca puede tener opiniones sobre el local de clientes que hayan visitado sus instalaciones. Estas se componen de un cuerpo y de una nota numérica. **La nota debe de estar entre 1 y 5, ambos inclusive. Solo puede existir una review del mismo cliente en la tasca**, pero sí puede ser editada y eliminada por el mismo que la publicó (o por el administrador). La propia Tasca también puede eliminar las reviews que los clientes dejan.
+
+## Tascas Favoritas
+
+Los Clientes pueden guardar sus tascas favoritas para así ser mostradas con mayor prioridad. **Si la tasca es eliminada, el valor de favorito no se eliminará, sino que no le será mostrado al usuario.**
+
+## Reservas
+
+La propia Tasca decide si su local permite reservas o no. Si tiene las reservas activadas, el cliente podrá realizarla mediante la aplicación, rellenando un simple formulario. Las reservas pueden tener un precio que debe de ser mayor o igual a 0.
+
