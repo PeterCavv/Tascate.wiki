@@ -10,13 +10,13 @@ Las Tascas son un subtipo de Usuario, por lo que heredan del mismo. Los atributo
 predeterminado en la misma aplicación.
 * La dirección de la tasca.
 
+> ⚠️ Es importante destacar que solo los usuarios de subtipo cliente son capaces de dejar reviews, de añadir tascas a favoritos y realizar reservas.
+
 ## Reviews de una Tasca
 
 Una Tasca puede tener opiniones sobre el local de clientes que hayan visitado sus instalaciones. Estas se componen de un cuerpo y de una nota numérica. **La nota debe de estar entre 1 y 5, ambos inclusive. Solo puede existir una review del mismo cliente en la tasca**, pero sí puede ser editada y eliminada por el mismo que la publicó (o por el administrador). La propia Tasca también puede eliminar las reviews que los clientes dejan.
 
 ## Tascas Favoritas
-
-> Prueba de esta cosa que no sé lo que es.
 
 Los Clientes pueden guardar sus tascas favoritas para así ser mostradas con mayor prioridad. **Si la tasca es eliminada, el valor de favorito no se eliminará, sino que no le será mostrado al usuario.**
 
