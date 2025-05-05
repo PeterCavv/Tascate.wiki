@@ -45,7 +45,7 @@ Al enviar los datos, **deberá esperar confirmación de un administrador que com
 
 Una _Tasca_ puede cambiar a un usuario de subtipo _Employee_ a subtipo _Manager_ y viceversa, **siempre y cuando pertenezcan a la tasca.**
 
-> ⚠️**Si un usuario ya existe con el mail que se intenta introducir, no se podrá crear. Eso cuenta para todos menos para las Tascas, que dependerá del CIF.**
+> ⚠️ Si un usuario ya existe con el mail que se intenta introducir, no se podrá crear. Eso cuenta para todos menos para las Tascas, que dependerá del CIF.
 
 ## Posts
 
