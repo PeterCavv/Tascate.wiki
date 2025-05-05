@@ -21,7 +21,7 @@ Es posible acceder a la aplicación **_Tascate_** y visionar ciertos datos como 
 
 A la hora de crear un usuario, se debe elegir el subtipo de usuario que es (Cliente, Tasca, Propietario, Empleado o Encargado), y deberá proporcionar diferente información dependiendo del elegido.
 
-![Sistema_Flujo_Creación_Usuarios](https://github.com/user-attachments/assets/33d4eea5-9018-4d89-944d-b14721013acf)
+![Sistema_Flujo_Creación_Usuarios](https://github.com/user-attachments/assets/331dda79-80c3-405f-adee-93f07394470b)
 
 ## Posts
 
