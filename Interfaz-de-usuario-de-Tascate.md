@@ -1,6 +1,6 @@
 # Diseño de Interfaz
 
-La interfaz de usuario de la aplicación **_Tascate_** ha sido diseñada íntegramente en **Figma**, centrándose en crear una experiencia atractiva, accesible y coherente con la temática de la aplicación: descubrir, valorar, compartir y reservar tascas (bares) de forma social e intuitiva.
+La interfaz de usuario de la aplicación **_Tascate_** ha sido diseñada íntegramente en **Figma** y con la asistencia de la librería **PrimeVue**, centrándose en crear una experiencia atractiva, accesible y coherente con la temática de la aplicación: descubrir, valorar, compartir y reservar tascas (bares) de forma social e intuitiva.
 
 ![image](https://github.com/user-attachments/assets/cd8de344-6aa9-4d92-9a26-f51b0c033168)
 
@@ -14,9 +14,9 @@ El diseño busca transmitir una estética **moderna**, **cercana** y **gastronó
 
 Se ha seleccionado una paleta que evoca calidez, elegancia y cercanía:
 
-* **Color Primario:** Vino tinto / burdeos – transmite sofisticación y vínculo con la cultura de la tasca.
-* **Color Secundario:** Verde oliva – aporta frescura y contraste visual.
-* **Fondo Claro:** Beige cálido – genera una lectura cómoda y agradable.
+* **Color Primario:** #dc2626 – transmite sofisticación y vínculo con la cultura de la tasca.
+* **Color Hover:** #b91c1c – aporta frescura y contraste visual.
+* **Fondo Claro:** #fecaca – genera una lectura cómoda y agradable.
 * **Texto y Iconografía:** Negro suave y grises – mantienen contraste sin ser agresivos.
 
 ### Tipografía
@@ -30,48 +30,35 @@ Se emplea una fuente sans-serif moderna, **Poppins**, por su excelente legibilid
 
 ### Componentes UI
 
-Los elementos principales diseñados en Figma son:
+Los elementos principales son:
 
-* **Botones:**
-  * Bordes redondeados y colores sólidos.
-  * Estados visuales definidos (hover, focus, disabled).
-* **Tarjetas de tasca:**
-  * Imagen, valoración, descripción corta y botón CTA.
-  * Sombra sutil y espaciado armonioso.
-* **Inputs de formulario:**
-  * Etiquetas flotantes y validación en tiempo real.
-  * Indicadores de error y confirmación.
-* **Navbar y Footer:**
-  * Menú superior fijo, navegación clara.
-  * Footer simple con enlaces rápidos y branding.
+* **InputText** – Para entradas de texto simples. Personalizado con bordes redondeados y padding amigable.
+* **Calendar** – Usado para seleccionar fechas. Estilo acorde a la interfaz, colores de selección adaptados.
+* **Dropdown** – Listas desplegables limpias, con iconografía y tamaño ajustado al diseño.
+* **Checkbox** – Cuadros de selección con feedback visual en hover y focus.
+* **Button** – Botones con color principal, bordes redondeados y efectos *hover/active* según Figma.
+* **Card** – Contenedor para mostrar bloques de contenido como las tascas. Usa sombras suaves y padding generoso.
+* **Select** y **MultiSelect** – Para selección individual o múltiple. Iconos, espaciado y tipografía uniformes.
+* **InputNumber** – Campos numéricos para cantidad, aforo, etc.
+* **InputMask** – Para formatos de entrada específicos como teléfono, DNI, etc.
+* **Password** – Campo seguro con indicadores de fortaleza visualmente alineados.
+* **RadioButton** – Alternativas exclusivas con estilo moderno.
+* **Textarea** – Campos de texto largos con redimensionamiento controlado.
+* **DataTable** – Para mostrar listas o reservas. Colores de fila y encabezados personalizables.
+* **Accordion** – Para desplegar contenido adicional sin recargar visualmente la interfaz.
+* **Dialog** – Ventanas modales con borde redondeado y fondo translúcido.
+* **Toast** – Notificaciones emergentes, con color según el tipo (éxito, error, info).
+*  **ProgressBar** y **ProgressSpinner** – Indicadores visuales adaptados al color principal.
+* **Avatar** – Para mostrar usuarios o imágenes de perfil con estilo circular.
 
-### Disposición y Navegación
-
-El diseño considera un flujo claro de navegación:
-
-* **Inicio:**
-  * Carrusel superior con tascas destacadas.
-  * Listado vertical con filtros.
-* **Detalle de tasca:**
-  * Imagen destacada grande.
-  * Información clara, CTA visible, secciones accesibles.
-* **Reserva paso a paso:**
-  * Proceso dividido en pasos (wizard).
-  * Confirmación visual tras cada selección.
 
 ## Diseño Responsivo
 
-El diseño se adapta a todos los dispositivos gracias a su planteamiento mobile-first. En Figma se incluyen maquetas específicas para:
+El diseño se adapta a todos los dispositivos gracias a su planteamiento mobile-first. Se incluyen maquetas específicas para:
 
 * **Desktop (≥1024px)**
 * **Tablet (768–1023px)**
 * **Móvil (≤767px)**
-
-En dispositivos móviles se prioriza:
-
-* Menús simplificados.
-* Botones grandes y accesibles.
-* Flujo lineal y centrado en la interacción con el pulgar.
 
 # Estándar para implementación del diseño
 
