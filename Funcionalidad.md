@@ -1,7 +1,7 @@
 Índice:
 1.  [Funcionalidad de Usuario](https://github.com/PeterCavv/Tascate/wiki/Funcionalidad#funcionalidad-de-usuario)
 2.  [Funcionalidad de Tascas](https://github.com/PeterCavv/Tascate/wiki/Funcionalidad#funcionalidad-de-las-tascas)
-3.  [Funcionalidad de Employees y Managers](https://github.com/PeterCavv/Tascate/wiki/Funcionalidad#funcionalidad-de-emplyees-y-managers)
+3.  [Funcionalidad de Employees y Managers](https://github.com/PeterCavv/Tascate/wiki/Funcionalidad#funcionalidad-de-employees-y-managers)
 
 ***
 
