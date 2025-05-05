@@ -43,7 +43,7 @@ Al enviar los datos, **deberá esperar confirmación de un administrador que com
 
 **Los _Usuarios_ de subtipo _Employee_ y _Managers_ solo pueden ser creados por una tasca, siéndoles asignados la misma como local en el que trabajan.**
 
-Una _Tasca_ puede cambiar a un usuario de subtipo _Employee_a subtipo _Manager_ y viceversa, **siempre y cuando pertenezcan a la tasca.**
+Una _Tasca_ puede cambiar a un usuario de subtipo _Employee_ a subtipo _Manager_ y viceversa, **siempre y cuando pertenezcan a la tasca.**
 
 ## Posts
 
@@ -81,3 +81,4 @@ Los Clientes pueden guardar sus tascas favoritas para así ser mostradas con may
 
 La propia Tasca decide si su local permite reservas o no. Si tiene las reservas activadas, el cliente podrá realizarla mediante la aplicación, rellenando un simple formulario. **Las reservas pueden tener un precio que debe de ser mayor o igual a 0**.
 
+# Funcionalidad de Employees y Managers
