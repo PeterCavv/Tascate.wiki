@@ -25,6 +25,18 @@ A la hora de crear un usuario, se debe elegir el subtipo de usuario que es (Clie
 
 ### Creación de Customers, Tascas, Employees y Managers.
 
+Para crear un Usuario de tipo _Customer_, simplemente se deberá seleccionar al crear el usuario que se desea ser un consumidor. El usuario deberá proporcionar cierta información para poder continuar con la creación del mismo, como el nombre completo y el correo electrónico. Una vez confirmados estos datos, el usuario deberá confirmar la creación desde su correo electrónico.
+
+Por otro lado, si se selecciona que se desea crear una _Tasca_, se deberá aportar información más específica, como:
+
+* **Nombre del establecimiento.**
+* **Dirección del local.**
+* **CIF de la empresa.**
+* **Nombre del titular.**
+* **DNI del titular.**
+
+La demás información (como es el horario, la gestión de los empleados, el menú etc) es posible introducirla una vez ya creada la cuenta.
+Al enviar los datos, **deberá esperar confirmación de un administrador que compruebe la veracidad de los datos aportados**. Si da su aprobación, la tasca ya se habrá creado.
 
 
 ## Posts
