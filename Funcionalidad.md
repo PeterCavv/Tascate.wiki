@@ -23,7 +23,7 @@ A la hora de crear un usuario, se debe elegir el subtipo de usuario que es (Clie
 
 ![Sistema_Flujo_Creación_Usuarios](https://github.com/user-attachments/assets/331dda79-80c3-405f-adee-93f07394470b)
 
-### Creación de Customers, Tascas, Employees y Managers.
+### Creación de Customers y Tascas
 
 Para crear un Usuario de tipo _Customer_, simplemente se deberá seleccionar al crear el usuario que se desea ser un consumidor. El usuario deberá proporcionar cierta información para poder continuar con la creación del mismo, como el nombre completo y el correo electrónico. Una vez confirmados estos datos, el usuario deberá confirmar la creación desde su correo electrónico.
 
@@ -34,10 +34,16 @@ Por otro lado, si se selecciona que se desea crear una _Tasca_, se deberá aport
 * **CIF de la empresa.**
 * **Nombre del titular.**
 * **DNI del titular.**
+* **Correo electrónico.**
 
 La demás información (como es el horario, la gestión de los empleados, el menú etc) es posible introducirla una vez ya creada la cuenta.
-Al enviar los datos, **deberá esperar confirmación de un administrador que compruebe la veracidad de los datos aportados**. Si da su aprobación, la tasca ya se habrá creado.
+Al enviar los datos, **deberá esperar confirmación de un administrador que compruebe la veracidad de los datos aportados**. Si da su aprobación, el usuario deberá confirmar por correo electrónico y, la tasca ya se habrá creado junto a la cuenta personal del dueño (subtipo _Owner_). 
 
+### Creación de Employees y Managers
+
+**Los _Usuarios_ de subtipo _Employee_ y _Managers_ solo pueden ser creados por una tasca, siéndoles asignados la misma como local en el que trabajan.**
+
+Una _Tasca_ puede cambiar a un usuario de subtipo _Employee_a subtipo _Manager_ y viceversa, **siempre y cuando pertenezcan a la tasca.**
 
 ## Posts
 
