@@ -52,7 +52,7 @@ Los elementos principales son:
 * **Avatar** – Para mostrar usuarios o imágenes de perfil con estilo circular.
 
 
-## Diseño Responsivo
+### Diseño Responsivo
 
 El diseño se adapta a todos los dispositivos gracias a su planteamiento mobile-first. Se incluyen maquetas específicas para:
 
@@ -60,19 +60,19 @@ El diseño se adapta a todos los dispositivos gracias a su planteamiento mobile-
 * **Tablet (768–1023px)**
 * **Móvil (≤767px)**
 
-## Identidad Visual: Logo de Tascate
+# Identidad Visual: Logo de Tascate
 
 ![Tascate](https://github.com/user-attachments/assets/8ada31cd-d454-4963-b54e-3b187e1916d7)
 
 El logotipo de **Tascate** representa visualmente los valores de la aplicación: organización, naturaleza colaborativa y dinamismo.
 
-### Concepto del diseño
+## Concepto del diseño
 
 - **Forma y símbolo central**: El asterisco en el centro simboliza tareas, elementos pendientes y nodos de conexión entre miembros de un equipo.
 - **Hoja envolvente**: Representa el crecimiento, la sostenibilidad del flujo de trabajo y la armonía en la gestión de proyectos.
 - **Círculo envolvente parcial**: Sugiere movimiento, continuidad y el carácter iterativo del desarrollo ágil.
 
-### Paleta de colores
+## Paleta de colores
 
 - **Verde azulado (#10b981)**: Transmite frescura, claridad mental y enfoque ecológico del trabajo.
 - **Amarillo vibrante (#facc15 aprox.)**: Representa energía, creatividad y proactividad. También mejora la visibilidad del logo sobre fondos oscuros.
