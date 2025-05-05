@@ -60,14 +60,22 @@ El diseño se adapta a todos los dispositivos gracias a su planteamiento mobile-
 * **Tablet (768–1023px)**
 * **Móvil (≤767px)**
 
-# Estándar para implementación del diseño
+## Identidad Visual: Logo de Tascate
 
-Para mantener coherencia entre diseño y desarrollo, se aplicarán las siguientes reglas:
+![Tascate](https://github.com/user-attachments/assets/8ada31cd-d454-4963-b54e-3b187e1916d7)
 
-* **Los colores y tipografías se gestionarán mediante tokens o variables globales en el frontend.**
-* **El espaciado y tamaños deben replicar las unidades establecidas en Figma.**
-* **Cualquier modificación sobre el diseño debe ser validada por el equipo antes de implementarse.**
+El logotipo de **Tascate** representa visualmente los valores de la aplicación: organización, naturaleza colaborativa y dinamismo.
 
+### Concepto del diseño
+
+- **Forma y símbolo central**: El asterisco en el centro simboliza tareas, elementos pendientes y nodos de conexión entre miembros de un equipo.
+- **Hoja envolvente**: Representa el crecimiento, la sostenibilidad del flujo de trabajo y la armonía en la gestión de proyectos.
+- **Círculo envolvente parcial**: Sugiere movimiento, continuidad y el carácter iterativo del desarrollo ágil.
+
+### Paleta de colores
+
+- **Verde azulado (#10b981)**: Transmite frescura, claridad mental y enfoque ecológico del trabajo.
+- **Amarillo vibrante (#facc15 aprox.)**: Representa energía, creatividad y proactividad. También mejora la visibilidad del logo sobre fondos oscuros.
 
 
 
