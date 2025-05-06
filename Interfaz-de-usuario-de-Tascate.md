@@ -13,13 +13,21 @@ Se ha seleccionado una paleta que evoca calidez, elegancia y cercanía:
 
 * **Color Primario:** #10b981  
   <img src="https://github.com/user-attachments/assets/ad42b372-7b6c-4078-af97-9cabe03cf349" width="70" alt="#FAD600" />
+> “El verde es más que un color: el verde es la quintaesencia de la naturaleza, es una ideología, un estilo de vida: es conciencia medioambiental, amor a la naturaleza.”
+> _- Eva Heller, 'Psicología del color'._
+
 
 * **Color Secundario:** #FAD600  
   <img src="https://github.com/user-attachments/assets/e940fd12-d9b2-4ede-942f-5f30c8b988e5" width="70" alt="#10b981" />
+> “Como color del Sol, el amarillo serena y anima. Los optimistas tienen un ánimo radiante, y el amarillo es su color. El amarillo irradia, sonríe, es el color principal de la amabilidad.”
+> _- Eva Heller, 'Psicología del color'._
 
 
 * **Texto y Iconografía:** Negro suave y grises – mantienen contraste sin ser agresivos.
   <img src="https://github.com/user-attachments/assets/c56915e2-16c4-444a-9da8-095e0ecf4194" width="700" alt="Grayscale" />
+> “El gris es conformista, busca siempre la adaptación, pues el que lo juzguemos claro u oscuro, depende mucho más de los colores que lo rodean que de su propio tono. El mismo gris puede parecer unas veces claro y otras veces oscuro.”
+> _- Eva Heller, 'Psicología del color'._
+
 
 ### Tipografía
 Se emplea una fuente sans-serif moderna, **'Inter'**, por su excelente legibilidad en pantallas:
@@ -28,6 +36,7 @@ Se emplea una fuente sans-serif moderna, **'Inter'**, por su excelente legibilid
 * **Subtítulos y secciones** (`18–20px`, semibold).
 * **Texto de cuerpo** (`14–16px`, regular).
 * **Ayudas o notas** (`12px`, light o italic).
+
 
 ### Componentes UI
 
@@ -61,8 +70,9 @@ El diseño se adapta a todos los dispositivos gracias a su planteamiento mobile-
 * **Tablet (768–1023px)**
 * **Móvil (≤767px)**
 
+
 # Identidad Visual: Logo de Tascate
-![Tascate](https://github.com/user-attachments/assets/8ada31cd-d454-4963-b54e-3b187e1916d7)
+ <img src="https://github.com/user-attachments/assets/8ada31cd-d454-4963-b54e-3b187e1916d7" width="300" alt="Tascate" />
 
 <picture>
   <source srcset="https://github.com/user-attachments/assets/0f384e22-cf27-4559-8a9b-5549a79e774d" media="(prefers-color-scheme: dark)" />
@@ -71,6 +81,7 @@ El diseño se adapta a todos los dispositivos gracias a su planteamiento mobile-
 </picture>
 
 El logotipo de **Tascate** representa visualmente los valores de la aplicación: organización, naturaleza colaborativa y dinamismo.
+La combinación de verde y amarillo no es casual: representa algo **fresco**, **innovador** y **energético**. 
 
 
 
