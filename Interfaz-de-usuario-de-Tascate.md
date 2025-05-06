@@ -6,22 +6,23 @@ La interfaz de usuario de la aplicación **_Tascate_** ha sido diseñada íntegr
 
 El diseño busca transmitir una estética **moderna**, **cercana** y **gastronómica**, apelando a un público joven, dinámico y socialmente activo.
 
-## Características del Diseño
-
-**El diseño sigue una línea visual coherente, atractiva y funcional.** Todas las vistas están pensadas para ser intuitivas, fácilmente navegables y adaptadas a distintos dispositivos.
 
 ### Paleta de Colores
 
 Se ha seleccionado una paleta que evoca calidez, elegancia y cercanía:
 
-* **Color Primario:** #dc2626 – transmite sofisticación y vínculo con la cultura de la tasca.
-* **Color Hover:** #b91c1c – aporta frescura y contraste visual.
-* **Fondo Claro:** #fecaca – genera una lectura cómoda y agradable.
+* **Color Primario:** #10b981  
+  <img src="https://github.com/user-attachments/assets/ad42b372-7b6c-4078-af97-9cabe03cf349" width="70" alt="#FAD600" />
+
+* **Color Secundario:** #FAD600  
+  <img src="https://github.com/user-attachments/assets/e940fd12-d9b2-4ede-942f-5f30c8b988e5" width="70" alt="#10b981" />
+
+
 * **Texto y Iconografía:** Negro suave y grises – mantienen contraste sin ser agresivos.
+  <img src="https://github.com/user-attachments/assets/c56915e2-16c4-444a-9da8-095e0ecf4194" width="700" alt="Grayscale" />
 
 ### Tipografía
-
-Se emplea una fuente sans-serif moderna, **Poppins**, por su excelente legibilidad en pantallas:
+Se emplea una fuente sans-serif moderna, **'Inter'**, por su excelente legibilidad en pantallas:
 
 * **Títulos grandes** (`24–32px`, bold).
 * **Subtítulos y secciones** (`18–20px`, semibold).
@@ -61,21 +62,16 @@ El diseño se adapta a todos los dispositivos gracias a su planteamiento mobile-
 * **Móvil (≤767px)**
 
 # Identidad Visual: Logo de Tascate
-
 ![Tascate](https://github.com/user-attachments/assets/8ada31cd-d454-4963-b54e-3b187e1916d7)
+
+<picture>
+  <source srcset="https://github.com/user-attachments/assets/0f384e22-cf27-4559-8a9b-5549a79e774d" media="(prefers-color-scheme: dark)" />
+  <source srcset="https://github.com/user-attachments/assets/6ebd8b5b-caa9-4f2e-917e-c4017a9693e6" media="(prefers-color-scheme: light)" />
+  <img src="https://github.com/user-attachments/assets/6ebd8b5b-caa9-4f2e-917e-c4017a9693e6" width="700" alt="Tascate" />
+</picture>
 
 El logotipo de **Tascate** representa visualmente los valores de la aplicación: organización, naturaleza colaborativa y dinamismo.
 
-## Concepto del diseño
-
-- **Forma y símbolo central**: El asterisco en el centro simboliza tareas, elementos pendientes y nodos de conexión entre miembros de un equipo.
-- **Hoja envolvente**: Representa el crecimiento, la sostenibilidad del flujo de trabajo y la armonía en la gestión de proyectos.
-- **Círculo envolvente parcial**: Sugiere movimiento, continuidad y el carácter iterativo del desarrollo ágil.
-
-## Paleta de colores
-
-- **Verde azulado (#10b981)**: Transmite frescura, claridad mental y enfoque ecológico del trabajo.
-- **Amarillo vibrante (#facc15 aprox.)**: Representa energía, creatividad y proactividad. También mejora la visibilidad del logo sobre fondos oscuros.
 
 
 
