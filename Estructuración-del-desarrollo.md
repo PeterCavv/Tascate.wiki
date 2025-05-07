@@ -2,7 +2,7 @@
 
 Este trato con el desarrollo del proyecto y organización entre los desarrolladores del mismo es fuertemente inspirado en la **metodología ágil Scrum** que divide el trabajo en ciclos o "sprints" donde, al final de cada uno, se revisa el trabajo realizado, se reajustan los planes y se pone en valor al cliente.
 
-El de la aplicación se podría reducir a lo siguiente:
+La estructura del desarrollo de la aplicación se podría reducir a lo siguiente:
 
 | Product owner                    | Scrum Master       | Equipo de desarrollo        |
 |----------------------------------|--------------------|-----------------------------|
