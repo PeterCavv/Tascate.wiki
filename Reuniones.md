@@ -12,8 +12,8 @@ Aquí se registran todas las reuniones realizadas por el equipo:
 
 | Asistente                  | Confirmación asistencia |
 |----------------------------|-------------------------|
-| [@Pedro Abad García](https://github.com/PeterCavv)         | [x]                     |
-| [@Miguel Ángel Navarro Liron](https://github.com/Snippyyy)| [x]                     |
-| [@María Martínez Ros](https://github.com/MariaMartinezRos)                           | [x]                     |
+| [@Pedro Abad García](https://github.com/PeterCavv)         | -[x]                     |
+| [@Miguel Ángel Navarro Liron](https://github.com/Snippyyy)| -[x]                     |
+| [@María Martínez Ros](https://github.com/MariaMartinezRos)                           | -[x]                     |
 
 </details>
