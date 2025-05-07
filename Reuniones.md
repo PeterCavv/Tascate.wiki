@@ -3,7 +3,7 @@
 Aquí se registran todas las reuniones realizadas por el equipo:
 
 <details>
-  <summary>📅 **Reunión 14 de Abril de 2025**</summary>
+  <summary><b>📅 **Reunión 14 de Abril de 2025**</b></summary>
 ## Acta de Reunión
 
 </details>
