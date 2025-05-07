@@ -116,3 +116,8 @@ Con esto, se da paso a la creación y a la asignación de tareas con la siguient
 | [[TASCATE] -  20 Creación del Nav, VueRouter y Traducciones con i18n](https://trello.com/c/5WRsOuqc/27-tascate-20-creaci%C3%B3n-del-nav-vuerouter-y-traducciones-con-i18n) | [@Pedro Abad García](https://github.com/PeterCavv)  | 
 
 </details>
+
+<details>
+  <summary><b>📅 Reunión 12 de Mayo de 2025</b></summary>
+  <br />
+</details>
