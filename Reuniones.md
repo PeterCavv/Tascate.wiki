@@ -22,7 +22,7 @@ Se han realizado todas las tareas marcadas para la fecha acordada.
 
 Es necesario una investigación más profunda sobre el funcionamiento de **Vue** con **Laravel** en una misma aplicación para así evitarnos tener que separar el desarrollo en dos, lo que llevaría más tiempo y más confusión al tratarse de un equipo pequeño.
 
-Se da comienzo a la creación de los CRUD necesarios, teniendo en cuenta que estos a futuro pueden ser modificados, ya sea por eliminación, cambio o adición de nuevas funcionalidades.
+Se da comienzo a la creación de los **_CRUD_** necesarios, teniendo en cuenta que estos a futuro pueden ser modificados, ya sea por eliminación, cambio o adición de nuevas funcionalidades.
 
 Los test que se acordaron realizar para el día en el que se celebra esta reunión no están finalizados, además de que aún presentan fallos. Se ha decidido que se alargará el proceso de estos hasta la siguiente reunión.
 
