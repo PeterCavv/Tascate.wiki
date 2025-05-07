@@ -30,3 +30,15 @@ El proyecto será desarrollado y subido a GitHub y seguirá la siguiente estruct
 * El nombre de la rama debe de ser el nombre de la aplicación y el número de la tarea. _Por ejemplo: TASCATE-01_.
 
 Las ramas requerirán de revisión antes de poder ser hacer merge a la rama principal. Además, deberán pasar los checks necesarios. **Las ramas solo serán subidas en el caso de que todo esté bien y la tarea se haya completado**. **El nombre del pull request que se haga de la rama al main debe de contener el nombre completo de la tarea.**
+
+## Inspiración en Metodología Scrum
+
+Este trato con el desarrollo del proyecto y organización entre los desarrolladores del mismo es fuertemente inspirado en la **metodología ágil Scrum** que divide el trabajo en ciclos o "sprints" donde, al final de cada uno, se revisa el trabajo realizado, se reajustan los planes y se pone en valor al cliente.
+
+El de la aplicación se podría reducir a lo siguiente:
+
+| Product owner | Scrum Master       | Equipo de desarrollo        |
+|---------------|--------------------|-----------------------------|
+| @Juan Carlos  | @Pedro Abad García | @Pedro Abad García          |
+|               |                    | @María Martínez Ros         |
+|               |                    | @Miguel Ángel Navarro Lirón |
