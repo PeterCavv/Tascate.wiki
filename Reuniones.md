@@ -10,10 +10,10 @@ Aquí se registran todas las reuniones realizadas por el equipo:
 
 ### **Asistentes a la reunión:**
 
-| Asistente                  | Confirmación asistencia |
-|----------------------------|-------------------------|
-| [@Pedro Abad García](https://github.com/PeterCavv)         | ✅ He asistido           |
-| [@Miguel Ángel Navarro Liron](https://github.com/Snippyyy)| ✅ He asistido                    |
-| [@María Martínez Ros](https://github.com/MariaMartinezRos)                           | ✅ He asistido                    |
+| Asistente                  | Confirmación asistencia                       |
+|----------------------------|-----------------------------------------------|
+| [@Pedro Abad García](https://github.com/PeterCavv)        | ✅ He asistido|
+| [@Miguel Ángel Navarro Liron](https://github.com/Snippyyy)| ✅ He asistido|
+| [@María Martínez Ros](https://github.com/MariaMartinezRos)| ✅ He asistido|
 
 </details>
