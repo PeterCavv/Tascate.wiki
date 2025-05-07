@@ -37,3 +37,13 @@ Con esto, se da paso a la creación y a la asignación de tareas con la siguient
 | [[TASCATE] - 13 CRUD de Tascas](https://trello.com/c/WnFbSvob/16-tascate-13-crud-de-tasca)|  [@Pedro Abad García](https://github.com/PeterCavv)  |
 
 </details>
+
+<details>
+  <summary><b>📅 Reunión 28 de Abril de 2025</b></summary>
+  <br />
+</details>
+
+<details>
+  <summary><b>📅 Reunión 5 de Mayo de 2025</b></summary>
+  <br />
+</details>
