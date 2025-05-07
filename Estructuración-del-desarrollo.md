@@ -1,6 +1,8 @@
 Índice:
 
 1. [Inspiración en Metodología Scrum](https://github.com/PeterCavv/Tascate/wiki/Estructuraci%C3%B3n-del-desarrollo#inspiración-en-metodología-scrum)
+2. [Reparto de tareas](https://github.com/PeterCavv/Tascate/wiki/Estructuraci%C3%B3n-del-desarrollo#reparto-de-tareas)
+3. [Control de versiones](https://github.com/PeterCavv/Tascate/wiki/Estructuraci%C3%B3n-del-desarrollo#control-de-versiones)
 
 # Inspiración en Metodología Scrum
 
