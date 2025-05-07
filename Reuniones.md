@@ -71,7 +71,7 @@ Las tareas a realizar serán tareas anteriores:
 | [[TASCATE] - 05 Test de Conexión con BDD](https://trello.com/c/ylCcfNj7/7-tascate-05-test-de-conexi%C3%B3n-bdd)| [@Miguel Ángel Navarro Liron](https://github.com/Snippyyy) |
 | [[TASCATE] - 11 CRUD de Usuarios](https://trello.com/c/Kk7dTnLK/14-tascate-11-crud-de-usuarios)| [@Miguel Ángel Navarro Liron](https://github.com/Snippyyy) |
 | [[DOC] - 01 Documentación de UI](https://trello.com/c/gzxOn3pH/17-doc-01-documentaci%C3%B3n-de-ui)| [@María Martínez Ros](https://github.com/MariaMartinezRos) |
-| |  [@Pedro Abad García](https://github.com/PeterCavv)  |
+| [[DOC] - 02 Documentación de la Aplicación](https://trello.com/c/EHgV4hID/29-doc-02-documentaci%C3%B3n-de-la-aplicaci%C3%B3n) |  [@Pedro Abad García](https://github.com/PeterCavv)  |
 
 </details>
 
