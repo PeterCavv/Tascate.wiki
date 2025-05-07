@@ -4,11 +4,11 @@ Este trato con el desarrollo del proyecto y organización entre los desarrollado
 
 El de la aplicación se podría reducir a lo siguiente:
 
-| Product owner | Scrum Master       | Equipo de desarrollo        |
-|---------------|--------------------|-----------------------------|
-| @Juan Carlos  | @Pedro Abad García | @Pedro Abad García          |
-|               |                    | @María Martínez Ros         |
-|               |                    | @Miguel Ángel Navarro Lirón |
+| Product owner                    | Scrum Master       | Equipo de desarrollo        |
+|----------------------------------|--------------------|-----------------------------|
+| @Juan Carlos Fernández Pellicer  | [@Pedro Abad García](https://github.com/PeterCavv)                   | [@Pedro Abad García](https://github.com/PeterCavv)          |
+|                                  |                    | [@María Martínez Ros](https://github.com/MariaMartinezRos)                            |
+|                                  |                    | [@Miguel Ángel Navarro Liron](https://github.com/Snippyyy)                            |
 
 # Reparto de tareas
 
