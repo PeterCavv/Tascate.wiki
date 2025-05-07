@@ -10,8 +10,6 @@ Aquí se registran todas las reuniones realizadas por el equipo:
 
 **Asistentes a la reunión:**
 
-- [x] Tarea completada
-
 | Asistente                  | Confirmación asistencia |
 |----------------------------|-------------------------|
 | [@Pedro Abad García](https://github.com/PeterCavv)         | ✅                    |
