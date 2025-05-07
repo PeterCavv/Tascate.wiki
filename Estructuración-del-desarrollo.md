@@ -1,6 +1,6 @@
 Índice:
 
-1. [Inspiración en Metodología Scrum](https://github.com/PeterCavv/Tascate/wiki/Estructuraci%C3%B3n-del-desarrollo#inspiración_en_metodología_scrum)
+1. [Inspiración en Metodología Scrum](https://github.com/PeterCavv/Tascate/wiki/Estructuraci%C3%B3n-del-desarrollo#inspiración-en-metodología-scrum)
 
 # Inspiración en Metodología Scrum
 
