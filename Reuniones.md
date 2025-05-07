@@ -8,7 +8,7 @@ Aquí se registran todas las reuniones realizadas por el equipo:
   
 ## Acta de Reunión 14/04/2025
 
-**Asistentes a la reunión:**
+### **Asistentes a la reunión:**
 
 | Asistente                  | Confirmación asistencia |
 |----------------------------|-------------------------|
