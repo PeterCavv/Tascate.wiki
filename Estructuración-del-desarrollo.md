@@ -31,7 +31,7 @@ El proyecto será desarrollado y subido a GitHub y seguirá la siguiente estruct
 
 Las ramas requerirán de revisión antes de poder ser hacer merge a la rama principal. Además, deberán pasar los checks necesarios. **Las ramas solo serán subidas en el caso de que todo esté bien y la tarea se haya completado**. **El nombre del pull request que se haga de la rama al main debe de contener el nombre completo de la tarea.**
 
-## Inspiración en Metodología Scrum
+# Inspiración en Metodología Scrum
 
 Este trato con el desarrollo del proyecto y organización entre los desarrolladores del mismo es fuertemente inspirado en la **metodología ágil Scrum** que divide el trabajo en ciclos o "sprints" donde, al final de cada uno, se revisa el trabajo realizado, se reajustan los planes y se pone en valor al cliente.
 
