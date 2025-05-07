@@ -1,3 +1,7 @@
+Índice:
+
+1. [Inspiración en Metodología Scrum](https://github.com/PeterCavv/Tascate/wiki/Estructuraci%C3%B3n-del-desarrollo#inspiración_en_metodología_scrum)
+
 # Inspiración en Metodología Scrum
 
 Este trato con el desarrollo del proyecto y organización entre los desarrolladores del mismo es fuertemente inspirado en la **metodología ágil Scrum** que divide el trabajo en ciclos o "sprints" donde, al final de cada uno, se revisa el trabajo realizado, se reajustan los planes y se pone en valor al cliente.
