@@ -78,4 +78,41 @@ Las tareas a realizar serán tareas anteriores:
 <details>
   <summary><b>📅 Reunión 5 de Mayo de 2025</b></summary>
   <br />
+
+## Acta de Reunión 05/05/2025
+
+### Asistentes a la reunión:
+
+| Asistente                  | Confirmación asistencia                       |
+|----------------------------|-----------------------------------------------|
+| [@Pedro Abad García](https://github.com/PeterCavv)        | ✅ He asistido|
+| [@Miguel Ángel Navarro Liron](https://github.com/Snippyyy)| ✅ He asistido|
+| [@María Martínez Ros](https://github.com/MariaMartinezRos)| ✅ He asistido|
+
+### Temas tratados
+
+Tras la finalización de los **_CRUD_**, se dará comienzo a la implementación de diversos servicios como el envío de emails para confirmación de creación de usuarios o para confirmar la reserva que se ha realizado en una de las tascas, además de la implementación de los roles y permisos de los distintos tipos de usuarios.
+
+Se queda en claro que: 
+
+* Una tasca debe de crear a sus propios empleados, por lo que **es capaz de crear usuarios pero solo de tipo Employee y Manager**.
+* Un administrador es capaz de obtener todo tipo de información, hasta los elementos eliminados de cada modelo, además de poder modificar y/o eliminar lo que sea conveniente. 
+* Nuestra aplicación funciona como una SPA (Single Page Aplication), por lo que solo dispone de un archivo `html`(en este caso se llama `app.blade.php` donde se cargará todos los archivos `.vue`.
+* Las rutas del frontend funcionan con **VueRouter**.
+* Los archivos javascript que conectan con la API serán servicios (**services**) y tendrán un formato como el siguiente: `UserService.js`.
+* La lógica de las vistas se separarán en archivos javascript llamados **composables**, cuyo nombre seguirá la siguiente lógica: `useLogin.js`.
+
+### Tareas asignadas
+
+Con esto, se da paso a la creación y a la asignación de tareas con la siguiente estructura:
+
+| Tarea a realizar           | Asignación |
+|----------------------------|------------|
+| [[TASCATE] - 14 Services y Composables de Vue](https://trello.com/c/esYLUmDK/20-tascate-14-services-y-composables-de-vue)| [@Pedro Abad García](https://github.com/PeterCavv)  | 
+| [[TASCATE] - 16 Implementación de Email](https://trello.com/c/taO9aDf9/23-tascate-16-implementaci%C3%B3n-de-email) | [@Pedro Abad García](https://github.com/PeterCavv) |
+| [[TASCATE] - 17 Implementación de Autenticación](https://trello.com/c/6RxelaJJ/24-tascate-17-implementaci%C3%B3n-de-autenticaci%C3%B3n) | [@Miguel Ángel Navarro Liron](https://github.com/Snippyyy) |
+| [[TASCATE] - 18 Roles/Permisos](https://trello.com/c/CwcWNVfv/25-tascate-18-roles-permisos) | [@Miguel Ángel Navarro Liron](https://github.com/Snippyyy) |
+| [[TASCATE] - 19 Vista de Inicio de Sesión](https://trello.com/c/mEeucCdp/26-tascate-19-vista-de-inicio-de-sesi%C3%B3n) | [@María Martínez Ros](https://github.com/MariaMartinezRos) |
+| [[TASCATE] -  20 Creación del Nav, VueRouter y Traducciones con i18n](https://trello.com/c/5WRsOuqc/27-tascate-20-creaci%C3%B3n-del-nav-vuerouter-y-traducciones-con-i18n) | [@Pedro Abad García](https://github.com/PeterCavv)  | 
+
 </details>
