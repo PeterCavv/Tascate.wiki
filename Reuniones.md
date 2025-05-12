@@ -133,7 +133,7 @@ Con esto, se da paso a la creación y a la asignación de tareas con la siguient
 
 ### Temas tratados
 
-Se ha cambiado la visión del desarrollo de la aplicación tras descubrir e investigar sobre Inertia, herramienta que permite crear por debajo todo lo necesario para poder trabajar en PHP y no tener que crear archivos innecesario creando una API, sobre todo cuando el desarrollo es integro, es decir, el proyecto es Laravel con Vue integrado, y no son dos aplicaciones independientes. Por esto, se ha decidido retroceder de commit hasta el de la tarea [TASCATE] - 04 Migraciones, y volver a la creación de los CRUD de los modelos y los test correspondientes.
+Se ha cambiado la visión del desarrollo de la aplicación tras descubrir e investigar sobre Inertia, herramienta que permite crear por debajo todo lo necesario para poder trabajar en PHP y no tener que crear archivos innecesario creando una API, sobre todo cuando el desarrollo es integro, es decir, el proyecto es Laravel con Vue integrado, y no son dos aplicaciones independientes. Por esto, se ha decidido retroceder de commit hasta el de la tarea [[TASCATE] - 04 Cambios en Migraciones](https://trello.com/c/oNaMxyqW/6-tascate-04-cambios-en-migraciones), y volver a la creación de los CRUD de los modelos y los test correspondientes.
 
 Se ha hablado de crear test a medida que se realicen las tareas, para poder implementar un Workflow que ejecute todos los test y verifique que todo funcione correctamente antes de que se haga el merge a main.
 
@@ -143,6 +143,7 @@ Con esto, se da paso a la creación y a la asignación de tareas con la siguient
 
 | Tarea a realizar           | Asignación |
 |----------------------------|------------|
+| [[TASCATE] - 22 Reinicio de Tascate](https://trello.com/c/Ifw6SfBf/41-tascate-26-pol%C3%ADticas)| [@Pedro Abad García](https://github.com/PeterCavv)  |
 | [[TASCATE] - 26 Políticas](https://trello.com/c/Ifw6SfBf/41-tascate-26-pol%C3%ADticas)| [ @María Martínez Ros](https://github.com/MariaMartinezRos)  | 
 | [[TASCATE] - 27 CRUD Modelos](https://trello.com/c/M5XibFQb/42-tascate-27-crud-modelos) | [@Pedro Abad García](https://github.com/PeterCavv), [ @María Martínez Ros](https://github.com/MariaMartinezRos), [@Miguel Ángel Navarro Liron](https://github.com/Snippyyy) |
 
