@@ -144,7 +144,7 @@ Con esto, se da paso a la creación y a la asignación de tareas con la siguient
 | Tarea a realizar           | Asignación |
 |----------------------------|------------|
 | [[TASCATE] - 26 Políticas](https://trello.com/c/Ifw6SfBf/41-tascate-26-pol%C3%ADticas)| [ @María Martínez Ros](https://github.com/MariaMartinezRos)  | 
-| [[TASCATE] - 27 CRUD Modelos](https://trello.com/c/M5XibFQb/42-tascate-27-crud-modelos) | [@Pedro Abad García](https://github.com/PeterCavv) [ @María Martínez Ros](https://github.com/MariaMartinezRos) [@Miguel Ángel Navarro Liron](https://github.com/Snippyyy) |
+| [[TASCATE] - 27 CRUD Modelos](https://trello.com/c/M5XibFQb/42-tascate-27-crud-modelos) | [@Pedro Abad García](https://github.com/PeterCavv), [ @María Martínez Ros](https://github.com/MariaMartinezRos), [@Miguel Ángel Navarro Liron](https://github.com/Snippyyy) |
 
 </details>
 
