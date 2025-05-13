@@ -121,7 +121,7 @@ Con esto, se da paso a la creación y a la asignación de tareas con la siguient
   <summary><b>📅 Reunión 12 de Mayo de 2025</b></summary>
   <br />
 
-## Acta de Reunión 05/05/2025
+## Acta de Reunión 12/05/2025
 
 ### Asistentes a la reunión:
 
