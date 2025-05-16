@@ -22,7 +22,6 @@ Un Usuario **puede o no ser premium**. Además, pueden tener amistad con otros u
 
 Un usuario debe de ser obligatoriamente uno de los siguientes subtipos:
 
-* **_Dueño_**: El dueño de una tasca. **Pueden tener más de una tasca**.
 * **_Empleado_**: Empleado de una tasca.
 * **_Encargado_**: Empleado de una tasca que supervisa a los demás empleados.
 * **_Cliente_**: Tipo de usuario que consume. **Puede realizar reservas en las tascas y escribir reviews en las mismas**.
