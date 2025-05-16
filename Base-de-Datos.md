@@ -7,7 +7,7 @@
 
 # Modelo Entidad Relación de la Base de Datos
 
-![ER_TFG_3](https://github.com/user-attachments/assets/a0a89219-1be0-41fe-bc60-44563d796f20)
+![ER_TFG_4 drawio](https://github.com/user-attachments/assets/6e32c00c-1e3c-42d2-8fa6-e273d666e3f3)
 
 ## Explicación del Modelo ER
 
