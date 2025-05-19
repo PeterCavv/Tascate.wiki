@@ -1,12 +1,12 @@
 ## Declaración de accesibilidad
 
-En [Nombre de la app o empresa], nos comprometemos a ofrecer una experiencia digital accesible para todas las personas, incluidas aquellas con discapacidad. Nuestro objetivo es garantizar que todas las funcionalidades sean perceptibles, operables, comprensibles y robustas para el mayor número posible de usuarios.
+En Tascate, nos comprometemos a ofrecer una experiencia digital accesible para todas las personas, incluidas aquellas con discapacidad. Nuestro objetivo es garantizar que todas las funcionalidades sean perceptibles, operables, comprensibles y robustas para el mayor número posible de usuarios.
 
 ### Estado de accesibilidad
 Este sitio web/aplicación ha sido desarrollado teniendo en cuenta las pautas de accesibilidad WCAG 2.1 en su nivel AA.
 
 Actualmente, se encuentra en un estado de:
-**[Pleno cumplimiento / Parcial cumplimiento / En proceso de mejora]**
+**En proceso de mejora**
 
 ### Medidas adoptadas
 - Diseño compatible con lectores de pantalla.
@@ -25,10 +25,10 @@ Estamos trabajando activamente para solucionarlas.
 ### Contacto
 Si encuentras algún problema de accesibilidad o tienes sugerencias de mejora, puedes escribirnos a:
 
-📧 **accesibilidad@[tudominio].com**
+📧 **administracion_tascate@gmail.com**
 
 Agradecemos tu ayuda para mejorar la experiencia de todas las personas.
 
 ---
 
-*Última revisión: [Fecha]*
+*Última revisión: 19/05/2025*
