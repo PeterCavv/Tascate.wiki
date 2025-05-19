@@ -152,4 +152,45 @@ Con esto, se da paso a la creación y a la asignación de tareas con la siguient
 <details>
   <summary><b>📅 Reunión 19 de Mayo de 2025</b></summary>
   <br />
+
+## Acta de Reunión 19/05/2025
+
+### Asistentes a la reunión:
+
+| Asistente                  | Confirmación asistencia                       |
+|----------------------------|-----------------------------------------------|
+| [@Pedro Abad García](https://github.com/PeterCavv)        | ✅ He asistido|
+| [@Miguel Ángel Navarro Liron](https://github.com/Snippyyy)| ✅ He asistido|
+| [@María Martínez Ros](https://github.com/MariaMartinezRos)| ✅ He asistido|
+
+### Temas tratados
+
+Se ha discutido sobre las tareas realizadas y las que no se han podido completar, en este caso [[TASCATE] - 27 CRUD Modelos](https://trello.com/c/M5XibFQb/42-tascate-27-crud-modelos). Los miembros nos hemos puesto de acuerdo para la división de la tarea y tenerla completada para antes del siguiente sprint. 
+
+La vista de inicio de sesión/creación de usuario (Customer o Tasca) ha sido desarrollada y expuesta en la reunión. Deben de corregirse ciertos detalles como la localización del formulario y la expansión del icono principal al realizar un hover sobre el mismo.
+
+Se van a aplicar las **traducciones** (o por lo menos tener instalada la herramienta que los hace) con **i18n para Vue 3** y se debe de terminar el navegador lateral de la aplicación, el cual debe de ocultarse en el caso de que el ancho de la pantalla se reduzca a una pantalla de móvil.
+
+Barajamos la posibildad de hacer un examen de accesibilidad para la página web que se rija por la **normativa WCGA 2.1 (Nivel AA)**.
+
+### Tareas asignadas
+
+Con esto, se da paso a la creación y a la asignación de tareas con la siguiente estructura:
+
+| Tarea a realizar           | Asignación |
+|----------------------------|------------|
+| [[TASCATE] - 27 CRUD Modelos](https://trello.com/c/M5XibFQb/42-tascate-27-crud-modelos) | [@Pedro Abad García](https://github.com/PeterCavv), [ @María Martínez Ros](https://github.com/MariaMartinezRos), [@Miguel Ángel Navarro Liron](https://github.com/Snippyyy) |
+| [[TASCATE] - 29 Implementar traducciones](https://trello.com/c/tFUl1Rkn/45-tascate-29-implementar-traducciones) | [@Pedro Abad García](https://github.com/PeterCavv) |
+| [[TASCATE] - 30 Implementar migas de pan](https://trello.com/c/DbGQlJ1k/46-tascate-30-implementar-migas-de-pan) | @María Martínez Ros](https://github.com/MariaMartinezRos) |
+
+</details>
+
+</details>
+
+<details>
+  <summary><b>📅 Reunión 19 de Mayo de 2025</b></summary>
+  <br />
+
+## Acta de Reunión 26/05/2025
+
 </details>
