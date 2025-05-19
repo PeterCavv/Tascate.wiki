@@ -181,7 +181,7 @@ Con esto, se da paso a la creación y a la asignación de tareas con la siguient
 |----------------------------|------------|
 | [[TASCATE] - 27 CRUD Modelos](https://trello.com/c/M5XibFQb/42-tascate-27-crud-modelos) | [@Pedro Abad García](https://github.com/PeterCavv), [ @María Martínez Ros](https://github.com/MariaMartinezRos), [@Miguel Ángel Navarro Liron](https://github.com/Snippyyy) |
 | [[TASCATE] - 29 Implementar traducciones](https://trello.com/c/tFUl1Rkn/45-tascate-29-implementar-traducciones) | [@Pedro Abad García](https://github.com/PeterCavv) |
-| [[TASCATE] - 30 Implementar migas de pan](https://trello.com/c/DbGQlJ1k/46-tascate-30-implementar-migas-de-pan) | @María Martínez Ros](https://github.com/MariaMartinezRos) |
+| [[TASCATE] - 30 Implementar migas de pan](https://trello.com/c/DbGQlJ1k/46-tascate-30-implementar-migas-de-pan) | [@María Martínez Ros](https://github.com/MariaMartinezRos) |
 
 </details>
 
