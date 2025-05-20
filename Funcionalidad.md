@@ -44,13 +44,15 @@ Al enviar los datos, **deberá esperar confirmación de un administrador que com
 
 **Los _Usuarios_ de subtipo _Employee_ y _Managers_ solo pueden ser creados por una tasca, siéndoles asignados la misma como local en el que trabajan.**
 
+Un _Manager_ puede crear o eliminar empleados del local donde trabaja **siempre y cuando tenga los permisos para hacerlo otorgados por la Tasca**.
+
 Una _Tasca_ puede cambiar a un usuario de subtipo _Employee_ a subtipo _Manager_ y viceversa, **siempre y cuando pertenezcan a la tasca.**
 
 > ⚠️ Si un usuario ya existe con el mail que se intenta introducir, no se podrá crear. Eso cuenta para todos menos para las Tascas, que dependerá del CIF.
 
 ## Posts
 
-Todos los usuarios son capaces de realizar un post. Estos tienen:
+Todos los usuarios son capaces de crear y ver post. Estos tienen:
 
 * El ID del usuario que lo creó.
 * El **titulo** del post, cuya **longitud debe de ser inferior o igual a 50**.
@@ -85,3 +87,7 @@ Los Clientes pueden guardar sus tascas favoritas para así ser mostradas con may
 La propia Tasca decide si su local permite reservas o no. Si tiene las reservas activadas, el cliente podrá realizarla mediante la aplicación, rellenando un simple formulario. **Las reservas pueden tener un precio que debe de ser mayor o igual a 0**.
 
 # Funcionalidad de Employees y Managers
+
+Para los usuarios de tipo Employee, la aplicación de Tascate se convierte en una de gestión del trabajo, donde podrán visualizar los horarios propios de trabajo, la localización del local, la solicitud de selección de días de vacaciones y días disponibles, además la opción de marcar la entrada y salida.
+
+Los Managers visualizan lo mismo que los _Employees_ pero con algún cambio: **son capaces de visualizar los empleados que han marcado entrada y salida** y, **si la Tasca lo permite, crear y eliminar usuarios de tipo _Employee_ para el local.**
