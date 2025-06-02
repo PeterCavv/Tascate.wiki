@@ -188,7 +188,7 @@ Con esto, se da paso a la creación y a la asignación de tareas con la siguient
 </details>
 
 <details>
-  <summary><b>📅 Reunión 26 de Mayo de 2025</b></summary>
+  <summary><b>📅 Reunión 2 de Junio de 2025</b></summary>
   <br />
 
 ## Acta de Reunión 02/06/2025
